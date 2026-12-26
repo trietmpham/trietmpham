@@ -1,61 +1,25 @@
-# Pham Minh Triet
+<picture><source media="(max-width: 600px)" srcset="./assets/year-phone.svg"><img src="./assets/year.svg" alt="Phạm Minh Triết. 1,286 GitHub contributions in the last year." width="100%"></picture>
 
-**Software engineering · Backend & full-stack development**
+I'm Triet, a software engineer in Da Nang, Vietnam. I build backends with Java and Spring Boot, and the web apps that run on them.
 
-I build backend services and full-stack applications with Java, TypeScript, and C#.
-My interests include backend architecture, distributed systems, and developer tooling with AI integration.
+## Client Hub
 
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" title="Java" width="36" height="36" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" alt="Spring Boot" title="Spring Boot" width="36" height="36" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" alt="C#" title="C#" width="36" height="36" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" alt=".NET" title=".NET" width="36" height="36" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TypeScript" title="TypeScript" width="36" height="36" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript" width="36" height="36" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" title="React" width="36" height="36" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" alt="Next.js" title="Next.js" width="36" height="36" />
-</p>
+<a href="https://github.com/trietmpham/client-hub-frontend"><picture><source media="(max-width: 600px)" srcset="./assets/client-hub-phone.webp"><img src="./assets/client-hub.webp" alt="Client Hub landing page: The platform for modern client work" width="100%"></picture></a>
 
-## Featured project
+My graduation project: a workspace where freelancers and their clients keep tasks, discussions, files and invoices together. Several companies can share one installation, with access checks in the service layer and row-level security in PostgreSQL keeping their data apart.
 
-### Client Hub
+Read the code: [backend](https://github.com/trietmpham/client-hub-backend) in Java 21 and Spring Boot, [web app](https://github.com/trietmpham/client-hub-frontend) in Next.js, [contracts](https://github.com/trietmpham/client-hub-contracts) in Solidity.
 
-My final-year graduation project, supported by research, requirements analysis, architecture documentation, and evaluation.
+## Smaller projects
 
-A shared client–freelancer workspace for projects, tasks, contextual discussions, and invoices. Optional extensions include human-reviewed PDF-to-task drafting, whole-invoice escrow, and audit-root anchoring.
+**[titan-match-engine](https://github.com/trietmpham/titan-match-engine)** matches buy and sell orders by price, then by arrival time. A stress test sends it a million orders from 100 threads. Java.
 
-| Component                 | Engineering focus                                                                                                               | Source                                                                |
-| ------------------------- | ------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------- |
-| **Backend**         | Java 21 / Spring Boot modular monolith; project and invoice workflows, tenant-aware services, access policies, and audit trails | [Explore backend](https://github.com/Triet1705/client-hub-backend)     |
-| **Web application** | Next.js / TypeScript dashboards for project work, tasks, invoices, and administration                                           | [Explore frontend](https://github.com/Triet1705/client-hub-frontend)   |
-| **Smart contracts** | Solidity escrow and audit-anchor contracts, plus a work-certificate prototype, with TypeScript tests                            | [Explore contracts](https://github.com/Triet1705/client-hub-contracts) |
+**[Chibi Link](https://github.com/trietmpham/AMD201-URLShortener)** shortens URLs. I built it with a classmate for a course, using .NET 8, React and PostgreSQL.
 
-The backend separates domain, application, infrastructure, web, and Web3 concerns into Maven modules. The repositories include Maven verification, frontend build, and Hardhat CI workflows.
+## Tools I use
 
-## Technologies I've worked with
+Java, Spring Boot, TypeScript, Next.js and PostgreSQL most of the time. I have also built projects with C#/.NET and Vue.
 
-| Area                             | Technologies                                         |
-| -------------------------------- | ---------------------------------------------------- |
-| **Languages**              | Java · TypeScript · JavaScript · C# · SQL        |
-| **Backend**                | Spring Boot · .NET · Node.js · Express · Fastify |
-| **Frontend**               | React · Next.js · Tailwind CSS                     |
-| **Data**                   | PostgreSQL · MySQL · Redis · MongoDB              |
-| **Development & delivery** | Git · Docker · GitHub Actions                      |
-| **Smart contracts**        | Solidity · Hardhat                                  |
+## Contact
 
-## Interests
-
-- **Backend architecture & distributed systems** — service boundaries, consistency, and reliable workflows.
-- **Developer tooling** — local-first tools and inspectable AI-assisted development.
-- **Simulation systems** — exploring game systems with C# and Godot.
-
-## GitHub activity
-
-<a href="https://github.com/Triet1705/">
-  <img alt="GitHub activity statistics" height="180em" src="https://github-stats-extended.vercel.app/api?username=Triet1705&theme=radical&show_icons=true&disable_animations=true" />
-  <img alt="Most used languages across GitHub repositories" height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Triet1705&theme=radical&layout=compact&card_width=450&size_weight=0.5&count_weight=0.5&disable_animations=true" />
-</a>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
-</p>
+[LinkedIn](https://www.linkedin.com/in/minh-triet-pham-a328ba396/) is the best way to reach me.
